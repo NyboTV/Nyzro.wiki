@@ -6,7 +6,7 @@ All measurements below were captured side-by-side on Windows 11 x64 (`26200`) wi
 
 ## 1. Standard & Multi-Gigabyte Archive Corpora
 
-### Game Files — *Farming Simulator 25* `.dds`/`.shapes`/`.i3d`/`.xml` (`260.81 MiB`, 173 files)
+### DirectX 3D Simulation Game Assets (`.dds`/3D/XML, `260.81 MiB`, 173 files)
 
 | Tool / Profile | Archive Size | Ratio | Pack Time | Unpack Speed |
 |---|---:|---:|---:|---:|
